@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ana Does It All | UGC Creator</title>
+<meta name="description" content="Ana Does It All: UGC videos for baby, home and travel brands, filmed in a real home with a real family. English and Portuguese.">
+<meta property="og:title" content="Ana Does It All | UGC Creator">
+<meta property="og:description" content="UGC videos for baby, home and travel brands. Filmed at home. English and Portuguese.">
+<meta property="og:image" content="https://anadoesitall.github.io/portfolio/media/little-spoon-2.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f8f3ec; --paper:#fffdf9; --ink:#2a2420; --soft:#6f645b; --line:#e6dccf;
+  --accent:#b5654a; --accent-soft:#f1e0d6; --sage:#8a9a83;
+  --serif:"Playfair Display",Georgia,serif; --script:"Pinyon Script",cursive; --sans:"DM Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(248,243,236,.88);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+nav.scrolled{border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--serif);font-size:20px;text-decoration:none;letter-spacing:.2px}
+.logo em{font-family:var(--script);font-style:normal;font-size:30px;color:var(--accent);margin:0 2px;position:relative;top:3px}
+nav ul{display:flex;gap:28px;list-style:none;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+nav ul a{text-decoration:none;color:var(--soft)} nav ul a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;padding:13px 26px;border-radius:999px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;font-weight:500;transition:transform .2s,background .2s}
+.btn:hover{background:var(--accent);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--paper)}
+nav .btn{padding:9px 18px;font-size:12px}
+
+/* hero */
+.hero{padding:64px 0 88px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:110px;align-items:center}
+.eyebrow{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,6.4vw,82px);line-height:1.02;margin:18px 0 22px}
+h1 .script{font-family:var(--script);color:var(--accent);font-size:1.3em;line-height:.6;display:inline-block;transform:translateY(.08em)}
+.lede{font-size:19px;color:var(--soft);max-width:30em}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}
+.chip{font-size:13px;border:1px solid var(--line);background:var(--paper);padding:6px 14px;border-radius:999px;color:var(--soft)}
+.hero-media{position:relative;justify-self:center;width:min(360px,100%)}
+.hero-media .phone{border-radius:28px;overflow:hidden;aspect-ratio:9/16;background:#ddd;box-shadow:0 30px 60px -25px rgba(60,40,25,.45);transform:rotate(2deg)}
+.hero-media .phone.back{position:absolute;width:58%;left:-16%;bottom:-8%;transform:rotate(-7deg);border:6px solid var(--paper)}
+.hero-media video{width:100%;height:100%;object-fit:cover;display:block}
+.hero-media .tag{position:absolute;right:-22px;top:-5%;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:13px;box-shadow:0 12px 24px -16px rgba(0,0,0,.3);transform:rotate(3deg)}
+.hero-media .tag b{font-family:var(--script);font-weight:400;color:var(--accent);font-size:24px;display:block;line-height:1}
+
+section{padding:88px 0}
+.head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,4.4vw,52px);line-height:1.08}
+h2 .script{font-family:var(--script);color:var(--accent);font-size:1.25em}
+.head p{color:var(--soft);max-width:28em}
+
+/* work */
+#work{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:28px 22px;max-width:900px;margin:0 auto}
+.grid .card{width:calc((100% - 44px)/3)}
+.card{position:relative;cursor:pointer}
+.card .frame{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:9/16;background:#e9e1d6}
+.card video{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.card:hover video{transform:scale(1.02)}
+.card .sound{position:absolute;right:10px;bottom:10px;width:38px;height:38px;border-radius:50%;background:rgba(255,253,249,.92);display:grid;place-items:center;border:none;cursor:pointer;font-size:16px}
+.card .type{position:absolute;left:10px;top:10px;background:rgba(255,253,249,.92);font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.card h3{font-family:var(--serif);font-weight:400;font-size:21px;margin-top:14px}
+.card p{font-size:14px;color:var(--soft)}
+.card .hook{font-size:13px;font-style:italic;margin-top:4px;line-height:1.4}
+.note{margin-top:28px;font-size:13px;color:var(--soft)}
+
+/* niches */
+.niches{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.niche{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:32px 28px}
+.niche .icon{width:52px;height:52px;border-radius:50%;background:var(--accent-soft);display:grid;place-items:center;margin-bottom:20px}
+.niche h3{font-family:var(--serif);font-weight:400;font-size:24px;margin-bottom:8px}
+.niche p{color:var(--soft);font-size:15px}
+#packages .niches{grid-template-columns:repeat(5,1fr);gap:16px}
+#packages .niche{padding:26px 22px}
+#packages .niche h3{font-size:20px;white-space:nowrap}
+@media (max-width:1000px){#packages .niches{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:700px){#packages .niches{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){#packages .niches{grid-template-columns:1fr}}
+
+/* services */
+#services{background:var(--ink);color:var(--paper)}
+#services h2 .script{color:#e7b49f}
+#services .head p{color:#c9bdb2}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#4a4039;border:1px solid #4a4039;border-radius:22px;overflow:hidden}
+.service{background:var(--ink);padding:30px 28px}
+.service .n{font-family:var(--script);font-size:34px;color:#e7b49f;line-height:1}
+.service h3{font-family:var(--serif);font-weight:400;font-size:22px;margin:10px 0 6px}
+.service p{color:#c9bdb2;font-size:15px}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+.about .photo{border-radius:200px 200px 24px 24px;overflow:hidden;aspect-ratio:4/5;background:#e9e1d6}
+.about .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.about p{color:var(--soft);margin-top:18px;font-size:18px}
+.about .sig{font-family:var(--script);font-size:46px;color:var(--accent);margin-top:20px;line-height:1}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.fact{border-top:1px solid var(--line);padding-top:12px;font-size:14px;color:var(--soft)}
+.fact b{display:block;font-family:var(--serif);font-weight:400;font-size:20px;color:var(--ink)}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;counter-reset:s}
+.step{position:relative;padding-top:56px}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:40px;height:40px;border-radius:50%;border:1px solid var(--accent);color:var(--accent);display:grid;place-items:center;font-family:var(--serif)}
+.step::after{content:"";position:absolute;top:20px;left:52px;right:-12px;height:1px;background:var(--line)}
+.step:last-child::after{display:none}
+.step h3{font-family:var(--serif);font-weight:400;font-size:22px;margin-bottom:6px}
+.step p{color:var(--soft);font-size:15px}
+
+/* contact */
+#contact{padding:100px 0 110px;text-align:center}
+#contact h2{font-size:clamp(40px,6vw,72px)}
+#contact p{color:var(--soft);max-width:34em;margin:18px auto 34px;font-size:18px}
+#contact .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.rates{display:inline-block;margin-top:34px;font-size:14px;color:var(--soft);border:1px dashed var(--line);padding:10px 18px;border-radius:12px}
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:13px;color:var(--soft)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (max-width:900px){
+  nav ul{display:none}
+  .hero{padding:36px 0 64px}
+  .hero .wrap,.about .wrap{grid-template-columns:1fr;gap:48px}
+  .hero-media{width:min(300px,78%)}
+  .grid{gap:22px 14px}
+  .grid .card{width:calc(50% - 7px)}
+  
+  .niches,.services{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .step::after{display:none}
+  section{padding:64px 0}
+  .about .photo{max-width:380px}
+}
+@media (max-width:520px){
+  .wrap{padding:0 16px}
+  .steps,.facts{grid-template-columns:1fr}
+  .card h3{font-size:18px}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav"><div class="wrap">
+  <a class="logo" href="#">Ana <em>does it</em> All</a>
+  <ul><li><a href="#work">Work</a></li><li><a href="#packages">Packages</a></li><li><a href="#about">About</a></li></ul>
+  <a class="btn" href="#contact">Work with me</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="rv">
+    <div class="eyebrow">UGC creator · English &amp; Português</div>
+    <h1>UGC videos for baby, home and <span class="script">travel</span> brands.</h1>
+    <p class="lede">Filmed in my real home, with my real family. English and Português.</p>
+    <div class="actions"><a class="btn" href="#contact">Work with me</a><a class="btn ghost" href="#work">See my work</a></div>
+    <div class="chips"><span class="chip">Product demos</span><span class="chip">Unboxings</span><span class="chip">Talking to camera</span><span class="chip">Voiceovers</span><span class="chip">Português</span></div>
+  </div>
+  <div class="hero-media rv">
+    <div class="phone"><video autoplay muted loop playsinline preload="metadata" poster="media/little-spoon-2.jpg"><source src="media/little-spoon-2-sdr.mp4" type="video/mp4"></video></div>
+    <div class="phone back"><video autoplay muted loop playsinline preload="metadata" poster="media/serenity-benji.jpg"><source src="media/serenity-benji-hdr.mp4" type='video/mp4; codecs="hvc1"'><source src="media/serenity-benji-sdr.mp4" type="video/mp4"></video></div>
+    <div class="tag"><b>hello!</b>tap a video for sound</div>
+  </div>
+</div></header>
+
+<section id="work"><div class="wrap">
+  <div class="head rv"><h2>Selected <span class="script">work</span></h2><p>Vertical 9:16, my own voice, no licensed music. Tap any video for sound.</p></div>
+  <div class="grid">
+    <article class="card rv">
+      <div class="frame"><span class="type">Voiceover</span>
+        <video muted loop playsinline preload="metadata" poster="media/serenity-benji.jpg"><source src="media/serenity-benji-hdr.mp4" type='video/mp4; codecs="hvc1"'><source src="media/serenity-benji-sdr.mp4" type="video/mp4"></video>
+        <button class="sound" aria-label="Turn sound on">🔇</button></div>
+      <h3>Serenity Kids</h3><p>Baby food, with my son · 23 s</p>
+      <p class="hook">Hook: "he reaches for these every single time."</p>
+    </article>
+    <article class="card rv">
+      <div class="frame"><span class="type">Talking to camera</span>
+        <video muted loop playsinline preload="metadata" poster="media/little-spoon-2.jpg"><source src="media/little-spoon-2-sdr.mp4" type="video/mp4"></video>
+        <button class="sound" aria-label="Turn sound on">🔇</button></div>
+      <h3>Little Spoon</h3><p>Baby and family review · 42 s</p>
+      <p class="hook">Hook: "no more mom guilt about this."</p>
+    </article>
+    <article class="card rv">
+      <div class="frame"><span class="type">Haul</span>
+        <video muted loop playsinline preload="metadata" poster="media/gap.jpg"><source src="media/gap-hdr.mp4" type='video/mp4; codecs="hvc1"'><source src="media/gap-sdr.mp4" type="video/mp4"></video>
+        <button class="sound" aria-label="Turn sound on">🔇</button></div>
+      <h3>Gap Factory</h3><p>Kids clothing · 12 s</p>
+      <p class="hook">Hook: "my 15-month-old has a better winter wardrobe than me."</p>
+    </article>
+    <article class="card rv">
+      <div class="frame"><span class="type">Lifestyle</span>
+        <video muted loop playsinline preload="metadata" poster="media/pajamas.jpg"><source src="media/pajamas-hdr.mp4" type='video/mp4; codecs="hvc1"'><source src="media/pajamas-sdr.mp4" type="video/mp4"></video>
+        <button class="sound" aria-label="Turn sound on">🔇</button></div>
+      <h3>Matching pajamas</h3><p>Family lifestyle · 14 s</p>
+      <p class="hook">Hook: "this, the baby napping, and the phone on dnd."</p>
+    </article>
+    <article class="card rv">
+      <div class="frame"><span class="type">Lifestyle</span>
+        <video muted loop playsinline preload="metadata" poster="media/thanksgiving.jpg"><source src="media/thanksgiving-hdr.mp4" type='video/mp4; codecs="hvc1"'><source src="media/thanksgiving-sdr.mp4" type="video/mp4"></video>
+        <button class="sound" aria-label="Turn sound on">🔇</button></div>
+      <h3>Family reading time</h3><p>Family lifestyle · 7 s</p>
+      <p class="hook">Hook: "So thankful this is what Thanksgiving looks like for me this year."</p>
+    </article>
+    <article class="card rv">
+      <div class="frame"><span class="type">Unboxing</span>
+        <video muted loop playsinline preload="metadata" poster="media/little-spoon.jpg"><source src="media/little-spoon-hdr.mp4" type='video/mp4; codecs="hvc1"'><source src="media/little-spoon-sdr.mp4" type="video/mp4"></video>
+        <button class="sound" aria-label="Turn sound on">🔇</button></div>
+      <h3>Little Spoon</h3><p>Baby and family · 19 s</p>
+      <p class="hook">Hook: "my favorite delivery just landed."</p>
+    </article>
+    <article class="card rv">
+      <div class="frame"><span class="type">Product demo</span>
+        <video muted loop playsinline preload="metadata" poster="media/serenity.jpg"><source src="media/serenity-hdr.mp4" type='video/mp4; codecs="hvc1"'><source src="media/serenity-sdr.mp4" type="video/mp4"></video>
+        <button class="sound" aria-label="Turn sound on">🔇</button></div>
+      <h3>Serenity Kids</h3><p>Baby food · 14 s</p>
+      <p class="hook">Hook: "the pouch my toddler reaches for every single time."</p>
+    </article>
+    <article class="card rv">
+      <div class="frame"><span class="type">Talking to camera</span>
+        <video muted loop playsinline preload="metadata" poster="media/pura-dor.jpg"><source src="media/pura-dor-sdr.mp4" type="video/mp4"></video>
+        <button class="sound" aria-label="Turn sound on">🔇</button></div>
+      <h3>Pura D'or</h3><p>Hair care review · 18 s</p>
+      <p class="hook">Hook: "2 years, pregnancy, postpartum, pregnant again, still my only shampoo."</p>
+    </article>
+    <article class="card rv">
+      <div class="frame"><span class="type">Hands only</span>
+        <video muted loop playsinline preload="metadata" poster="media/laundry.jpg"><source src="media/laundry-sdr.mp4" type="video/mp4"></video>
+        <button class="sound" aria-label="Turn sound on">🔇</button></div>
+      <h3>Seventh Generation</h3><p>Home and cleaning · 14 s</p>
+      <p class="hook">Hook: "the only laundry detergent I allow in my house."</p>
+    </article>
+  </div>
+  <p class="note rv">All videos are self-made samples, not paid ads or brand endorsements.</p>
+</div></section>
+
+<section id="niches"><div class="wrap">
+  <div class="head rv"><h2>Where I <span class="script">fit</span></h2><p>Three categories I live in every day.</p></div>
+  <div class="niches">
+    <div class="niche rv"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b5654a" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="9" r="5"/><path d="M10 8.5h.01M14 8.5h.01M10.5 11c.8.6 2.2.6 3 0M6 21c1-3 3.3-5 6-5s5 2 6 5"/></svg></div>
+      <h3>Baby &amp; family</h3><p>Feeding, toys, nursery and family routines, with my son and husband on camera.</p></div>
+    <div class="niche rv"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b5654a" stroke-width="1.5" stroke-linecap="round"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/><path d="M10 21v-5h4v5"/></svg></div>
+      <h3>Home &amp; cleaning</h3><p>Laundry, kitchen and organizing, in a lived-in home.</p></div>
+    <div class="niche rv"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b5654a" stroke-width="1.5" stroke-linecap="round"><rect x="6" y="7" width="12" height="14" rx="2"/><path d="M9 7V4h6v3M6 12h12M9 21v1M15 21v1"/></svg></div>
+      <h3>Travel &amp; lifestyle</h3><p>Packing, bags and travel with a little one.</p></div>
+  </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="head rv"><h2>What I <span class="script">make</span></h2><p>Ready to post or run as ads.</p></div>
+  <div class="services rv">
+    <div class="service"><div class="n">one</div><h3>Product demos</h3><p>The product in real use: the squeeze, the pour, the result.</p></div>
+    <div class="service"><div class="n">two</div><h3>Unboxings</h3><p>From the doorstep to first use.</p></div>
+    <div class="service"><div class="n">three</div><h3>Talking to camera</h3><p>Honest reviews, in my words.</p></div>
+    <div class="service"><div class="n">four</div><h3>Voiceovers</h3><p>Hands and product, with my voice.</p></div>
+    <div class="service"><div class="n">five</div><h3>Português</h3><p>Native Brazilian Portuguese videos and voiceovers.</p></div>
+    <div class="service"><div class="n">six</div><h3>Hauls</h3><p>Piece by piece, with real first reactions.</p></div>
+  </div>
+</div></section>
+
+<section id="about" class="about"><div class="wrap">
+  <div class="photo rv"><img src="media/about.jpg" alt="Ana in her kitchen"></div>
+  <div class="rv">
+    <div class="eyebrow">Hi, I'm Ana</div>
+    <h2>The mom who <span class="script">does it all</span></h2>
+    <p>Mom, wife and creator. I film at home, with my family, using products I actually have in the house.</p>
+    <p>I speak English and Portuguese, and I only say what's on your label or your site.</p>
+    <div class="facts">
+      <div class="fact"><b>EN + PT</b>native Portuguese</div>
+      <div class="fact"><b>Real home</b>real family</div>
+      <div class="fact"><b>4K</b>vertical video</div>
+    </div>
+    <div class="sig">Ana</div>
+  </div>
+</div></section>
+
+<section id="process"><div class="wrap">
+  <div class="head rv"><h2>How we <span class="script">work</span></h2></div>
+  <div class="steps">
+    <div class="step rv"><h3>Brief</h3><p>The product, the goal and any must-say points.</p></div>
+    <div class="step rv"><h3>Hooks</h3><p>I send hook ideas for your OK before filming.</p></div>
+    <div class="step rv"><h3>Film</h3><p>Shot and edited at home, clean audio, your text.</p></div>
+    <div class="step rv"><h3>Deliver</h3><p>Your edited video, plus the raw footage if you want it.</p></div>
+  </div>
+</div></section>
+
+<section id="packages"><div class="wrap">
+  <div class="head rv"><h2>Ways to <span class="script">work</span> together</h2><p>Prices depend on where the video runs, your own posts or paid ads. Ask me for a quote.</p></div>
+  <div class="niches">
+    <div class="niche rv"><h3>One video</h3><p>One finished video for your feed or site.</p></div>
+    <div class="niche rv"><h3>Video + hooks</h3><p>One video with extra openings to test as ads.</p></div>
+    <div class="niche rv"><h3>Bundle</h3><p>3 videos for one product or launch.</p></div>
+    <div class="niche rv"><h3>Bilingual</h3><p>The same video in English and Portuguese.</p></div>
+    <div class="niche rv"><h3>Monthly content</h3><p>A set of videos every month.</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap rv">
+  <div class="eyebrow">Let's work together</div>
+  <h2>Tell me about your <span class="script">product</span></h2>
+  <p>Send me the product and what you need. I'll reply with hook ideas and a quote.</p>
+  <div class="actions">
+    <a class="btn" href="mailto:anaslbugc@gmail.com?subject=UGC%20collaboration">anaslbugc@gmail.com</a>
+    <a class="btn ghost" href="https://www.instagram.com/anadoesitall/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 Ana Does It All</span><span>UGC creator · English &amp; Português</span></div></footer>
+
+<script>
+// sticky nav border
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>10),{passive:true});
+
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
+
+// portfolio videos: play muted when visible, tap for sound
+const cards=[...document.querySelectorAll('.card')];
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else{v.pause()}}),{threshold:.35});
+cards.forEach(c=>{
+  const v=c.querySelector('video'),b=c.querySelector('.sound');
+  vio.observe(v);
+  c.addEventListener('click',()=>{
+    const on=v.muted;
+    cards.forEach(o=>{const ov=o.querySelector('video');ov.muted=true;o.querySelector('.sound').textContent='🔇'});
+    if(on){v.muted=false;v.currentTime=0;v.play().catch(()=>{});b.textContent='🔊'}
+  });
+});
+
+// hero phones: tap for sound too
+document.querySelectorAll('.hero-media .phone').forEach(ph=>{
+  const v=ph.querySelector('video'); if(!v) return;
+  ph.style.cursor='pointer';
+  ph.addEventListener('click',()=>{
+    const on=v.muted;
+    document.querySelectorAll('video').forEach(o=>o.muted=true);
+    document.querySelectorAll('.card .sound').forEach(b=>b.textContent='🔇');
+    if(on){v.muted=false;v.currentTime=0;v.play().catch(()=>{})}
+  });
+});
+</script>
+</body>
+</html>
