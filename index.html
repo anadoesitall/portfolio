@@ -161,7 +161,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <nav id="nav"><div class="wrap">
   <a class="logo" href="#">Ana <em>does it</em> All</a>
-  <ul><li><a href="#work">Work</a></li><li><a href="#packages">Packages</a></li><li><a href="#about">About</a></li></ul>
+  <ul><li><a href="#brands">Brands</a></li><li><a href="#work">Work</a></li><li><a href="#packages">Packages</a></li><li><a href="#about">About</a></li></ul>
   <a class="btn" href="#contact">Work with me</a>
 </div></nav>
 
@@ -180,6 +180,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="tag"><b>hello!</b>tap a video for sound</div>
   </div>
 </div></header>
+
+<section id="brands"><div class="wrap">
+  <div class="head rv"><h2>Brands I've <span class="script">worked with</span></h2><p>Brand partnerships, filmed at home with my family.</p></div>
+  <div class="grid">
+    <article class="card rv" data-cat="home pregnancy">
+      <div class="frame"><span class="type">Reel</span>
+        <video muted loop playsinline preload="metadata" poster="media/i-wanna-sleep.jpg"><source src="media/i-wanna-sleep-hdr.mp4" type='video/mp4; codecs="hvc1"'><source src="media/i-wanna-sleep-sdr.mp4" type="video/mp4"></video>
+        <button class="sound" aria-label="Turn sound on">🔇</button></div>
+      <h3>I Wanna Sleep</h3><p>Instagram reel, full-body pillow · 49 s</p>
+      <p class="hook">The partnership video was made in Portuguese. This is the English version.</p>
+    </article>
+    <article class="card rv" data-cat="home pregnancy">
+      <div class="frame"><span class="type">Story</span>
+        <video muted loop playsinline preload="metadata" poster="media/i-wanna-sleep-story.jpg"><source src="media/i-wanna-sleep-story-hdr.mp4" type='video/mp4; codecs="hvc1"'><source src="media/i-wanna-sleep-story-sdr.mp4" type="video/mp4"></video>
+        <button class="sound" aria-label="Turn sound on">🔇</button></div>
+      <h3>I Wanna Sleep</h3><p>Instagram story, pillow with my code · 17 s</p>
+      <p class="hook">The partnership story was made in Portuguese. This is the English version.</p>
+    </article>
+  </div>
+</div></section>
 
 <section id="work"><div class="wrap">
   <div class="head rv"><h2>Selected <span class="script">work</span></h2><p>Vertical 9:16, my own voice, no licensed music. Tap any video for sound.</p></div>
@@ -376,7 +396,7 @@ cards.forEach(c=>{
 document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('.filters button').forEach(o=>o.classList.toggle('on',o===b));
   const f=b.dataset.f;
-  cards.forEach(c=>{const show=f==='all'||(c.dataset.cat||'').split(' ').includes(f);c.classList.toggle('hide',!show);c.classList.add('in');if(!show){const v=c.querySelector('video');v.pause();v.muted=true;c.querySelector('.sound').textContent='🔇'}});
+  cards.filter(c=>c.closest('#work')).forEach(c=>{const show=f==='all'||(c.dataset.cat||'').split(' ').includes(f);c.classList.toggle('hide',!show);c.classList.add('in');if(!show){const v=c.querySelector('video');v.pause();v.muted=true;c.querySelector('.sound').textContent='🔇'}});
 }));
 // hero phones: tap for sound too
 document.querySelectorAll('.hero-media .phone').forEach(ph=>{
