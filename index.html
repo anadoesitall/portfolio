@@ -45,6 +45,13 @@ h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,6.4vw,82px);lin
 h1 .script{font-family:var(--script);color:var(--accent);font-size:1.3em;line-height:.6;display:inline-block;transform:translateY(.08em)}
 .lede{font-size:19px;color:var(--soft);max-width:30em}
 .stat{font-size:15px;color:var(--ink);margin-top:14px}.stat b{font-weight:600}.stat span{color:var(--soft);font-size:13px}
+/* audience */
+#audience{padding-top:24px}
+.aud{display:grid;grid-template-columns:repeat(2,minmax(0,360px));gap:28px;justify-content:center}
+.aud figure{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:12px;box-shadow:0 20px 40px -28px rgba(60,40,25,.45)}
+.aud img{width:100%;display:block;border-radius:14px}
+.aud figcaption{font-size:14px;color:var(--soft);padding:12px 6px 4px;text-align:center}
+@media(max-width:700px){.aud{grid-template-columns:1fr}}
 .hero .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}
 .chip{font-size:13px;border:1px solid var(--line);background:var(--paper);padding:6px 14px;border-radius:999px;color:var(--soft)}
@@ -170,7 +177,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="eyebrow">UGC creator · English &amp; Português</div>
     <h1>Real mom UGC for baby, beauty, home and <span class="script">family</span> brands.</h1>
     <p class="lede">Filmed in my real home in Brooklyn, with my real family. Mom of one, expecting baby #2. English and Português.</p>
-    <p class="stat"><b>272K views</b> in the last 30 days, about 95% from people who don't follow me. <span>(Instagram, Nov 28 to Dec 27, 2026)</span></p>
+    <p class="stat"><b>307K views</b> in the last 30 days, about 95% from people who don't follow me. <span>(Instagram, Nov 29 to Dec 28, 2026)</span></p>
     <div class="actions"><a class="btn" href="#contact">Work with me</a><a class="btn ghost" href="#work">See my work</a></div>
     <div class="chips"><span class="chip">Product demos</span><span class="chip">Unboxings</span><span class="chip">Talking to camera</span><span class="chip">Voiceovers</span><span class="chip">Try-ons</span><span class="chip">Português</span></div>
   </div>
@@ -180,6 +187,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="tag"><b>hello!</b>tap a video for sound</div>
   </div>
 </div></header>
+
+<section id="audience"><div class="wrap">
+  <div class="head rv"><h2>My <span class="script">audience</span></h2><p>Real screenshots from my Instagram insights, Nov 29 to Dec 28, 2026.</p></div>
+  <div class="aud">
+    <figure class="rv"><img src="media/ig-insights-views.jpg" alt="Instagram insights: 307,434 views in the last 30 days, mostly from non-followers" loading="lazy"><figcaption>307K views in 30 days, 95% from non-followers</figcaption></figure>
+    <figure class="rv"><img src="media/ig-insights-audience.jpg" alt="Instagram insights: top locations United States 44.4%, Brazil 12.8%; top languages English 60.8%, Portuguese 23.8%" loading="lazy"><figcaption>Mostly US, with a strong Brazilian audience. English and Português.</figcaption></figure>
+  </div>
+</div></section>
 
 <section id="brands"><div class="wrap">
   <div class="head rv"><h2>Brands I've <span class="script">worked with</span></h2><p>Brand partnerships, filmed at home with my family.</p></div>
